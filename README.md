@@ -1,6 +1,12 @@
 # Electronics Mini-Projects
 
+[![YouTube Short](https://img.shields.io/badge/YouTube%20Short-Video-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@TinkerVolt/shorts)
+[![MIT License](https://img.shields.io/badge/License-MIT-green.svg?style=flat)](LICENSE)
+
+## Overview
 A grouped collection of five additional bench electronics prototypes from [@TinkerVolt](https://www.youtube.com/@TinkerVolt). Mains and high-voltage experiments include safety warnings and omit build instructions and component values.
+
+- **Safety Guidelines:** [SAFETY.md](SAFETY.md)
 
 ---
 
